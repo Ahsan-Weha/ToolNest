@@ -39,4 +39,4 @@ Then open the address it prints. Any static file server works.
 
 ---
 
-Made by [Ahsan Weha](https://github.com/Ahsan-Weha)
+Made by [Ahsan Weha](https://ahsanweha.site)
