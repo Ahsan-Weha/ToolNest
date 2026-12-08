@@ -1,6 +1,6 @@
 # ToolNest
 
-**79 everyday tools for PDFs, images, text and code. Everything runs in your browser, so your files never leave your device.**
+**75 everyday tools for PDFs, images, text and code. Everything runs in your browser, so your files never leave your device.**
 
 [**Open ToolNest →**](https://toolnest-nine-omega.vercel.app)
 
